@@ -9,7 +9,7 @@
     "bar-widget"
   ],
   "entryPoints": {
-    "barWidget": "Lumbre.qml"
+    "barWidget": "FlameWidget.qml"
   },
   "barWidget": {
     "displayName": "Lumbre",

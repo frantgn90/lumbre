@@ -58,7 +58,7 @@ def mode():
         if not (settings.ROOT/'manifest.json').exists(): raise SystemExit(0)
         try:
             layout=json.loads((Path.home()/'.config/omarchy/shell.json').read_text())['bar']['layout']
-            if not any(w.get('id')=='lumbre.voice' for group in layout.values() if isinstance(group,list) for w in group if isinstance(w,dict)):
+            if not any(w.get('id')=='lumbre.assistant' for group in layout.values() if isinstance(group,list) for w in group if isinstance(w,dict)):
                 end_chat()
                 raise SystemExit(0)
         except (OSError,ValueError,KeyError): return 'waiting'

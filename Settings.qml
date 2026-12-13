@@ -6,7 +6,7 @@ import Quickshell.Io
 
 Scope {
     id: app
-    readonly property string cli: Quickshell.env("HOME") + "/.config/omarchy/plugins/lumbre.voice/lumbre"
+    readonly property string cli: Quickshell.env("HOME") + "/.config/omarchy/plugins/lumbre.assistant/lumbre"
     property bool ready: false
     property bool first: true
     property bool spanish: Qt.locale().name.startsWith("es")

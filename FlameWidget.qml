@@ -7,10 +7,10 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "lumbre.voice"
+  moduleName: "lumbre.assistant"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
-  readonly property string controller: Quickshell.env("HOME") + "/.config/omarchy/plugins/lumbre.voice/lumbre"
+  readonly property string controller: Quickshell.env("HOME") + "/.config/omarchy/plugins/lumbre.assistant/lumbre"
   property string mode: "offline"
   property double queryStarted: 0
   // Voxtype is shared. Only change the flame for a recording we started.

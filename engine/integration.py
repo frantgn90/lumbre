@@ -11,19 +11,19 @@ CLI=HOME/'.local/bin/lumbre'
 STAMP=s.STATE/'plugin-version'
 DISABLED=s.STATE/'uninstalled'
 RUNTIME=Path(os.environ.get('XDG_RUNTIME_DIR',f'/run/user/{os.getuid()}'))/'astra'
-START='-- BEGIN lumbre.voice'
-END='-- END lumbre.voice'
-UNIT_TEXT="""# Managed by lumbre.voice
+START='-- BEGIN lumbre.assistant'
+END='-- END lumbre.assistant'
+UNIT_TEXT="""# Managed by lumbre.assistant
 [Unit]
 Description=Lumbre local wake phrase detector
 PartOf=graphical-session.target
 After=voxtype.service
 Wants=voxtype.service
-ConditionPathExists=%h/.config/omarchy/plugins/lumbre.voice/lumbre
+ConditionPathExists=%h/.config/omarchy/plugins/lumbre.assistant/lumbre
 
 [Service]
 Type=simple
-ExecStart=%h/.config/omarchy/plugins/lumbre.voice/lumbre wake --service
+ExecStart=%h/.config/omarchy/plugins/lumbre.assistant/lumbre wake --service
 Restart=on-failure
 RestartSec=8
 UMask=0077
@@ -99,7 +99,7 @@ def apply(values):
     if not shutil.which(os.path.expanduser(executable)): raise ValueError('CLI · '+executable)
     if not BINDINGS.exists(): raise ValueError('Omarchy · bindings.lua')
     if CLI.exists() and CLI.resolve()!=s.ROOT/'lumbre': raise ValueError(str(CLI)+' already exists')
-    if UNIT.exists() and not UNIT.read_text().startswith('# Managed by lumbre.voice'): raise ValueError(str(UNIT)+' already exists')
+    if UNIT.exists() and not UNIT.read_text().startswith('# Managed by lumbre.assistant'): raise ValueError(str(UNIT)+' already exists')
     before=BINDINGS.read_text()
     after=bindings(before,cfg)
     prepare(cfg)
@@ -127,7 +127,7 @@ def apply(values):
 
 def uninstall():
     write(DISABLED,'1')
-    if UNIT.exists() and UNIT.read_text().startswith('# Managed by lumbre.voice'):
+    if UNIT.exists() and UNIT.read_text().startswith('# Managed by lumbre.assistant'):
         service('stop',UNIT.name)
         UNIT.unlink()
         service('daemon-reload')

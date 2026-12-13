@@ -1,6 +1,6 @@
 # Lumbre para Omarchy
 
-Lumbre es el proyecto. Astra es el nombre predeterminado de la asistente. El comando principal es `lumbre`. Usa `lumbre --help` para ver sus opciones. El código se instala como plugin de barra con el identificador `lumbre.voice`.
+Lumbre es el proyecto. Astra es el nombre predeterminado de la asistente. El comando principal es `lumbre`. Usa `lumbre --help` para ver sus opciones. El código se instala como plugin de barra con el identificador `lumbre.assistant`.
 
 ## Instalación
 
@@ -69,4 +69,4 @@ Comprueba la configuración con `lumbre check` y el detector con `lumbre status`
 
 ## Actualización y retirada
 
-Usa `omarchy plugin update lumbre.voice` para actualizar desde el repositorio de origen. Para una retirada limpia, ejecuta primero `lumbre uninstall` y luego elimina el plugin desde Omarchy. El primer paso retira los atajos, el enlace del comando y el servicio. El segundo elimina el código. Los ajustes, el perfil y los modelos se conservan. Si solo retiras el widget, el detector sale al comprobar la barra y quedan los archivos de integración. Para reactivar después de desinstalar, abre los ajustes con clic derecho y guarda de nuevo.
+Usa `omarchy plugin update lumbre.assistant` para actualizar desde el repositorio de origen. Para una retirada limpia, ejecuta primero `lumbre uninstall` y luego elimina el plugin desde Omarchy. El primer paso retira los atajos, el enlace del comando y el servicio. El segundo elimina el código. Los ajustes, el perfil y los modelos se conservan. Si solo retiras el widget, el detector sale al comprobar la barra y quedan los archivos de integración. Para reactivar después de desinstalar, abre los ajustes con clic derecho y guarda de nuevo.

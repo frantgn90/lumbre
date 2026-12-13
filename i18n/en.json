@@ -1,0 +1,12 @@
+{
+  "listening": "Lumbre · Listening for the wake phrase. Click to pause. Right-click for settings.",
+  "chat": "Lumbre · Chat active. Click to end and pause. Right-click for settings.",
+  "busy": "Omarchy dictation · Lumbre is waiting until you finish. Right-click for settings.",
+  "paused": "Lumbre · Voice activation paused. Click to resume. Right-click for settings.",
+  "locked": "Lumbre · Waiting for unlock. Right-click for settings.",
+  "legacy": "Lumbre · Stop the previous listener with Ctrl+C in its terminal. Right-click for settings.",
+  "offline": "Lumbre · Service offline. Click to start. Right-click for settings.",
+  "error": "Lumbre · Check settings and microphone. Right-click for settings.",
+  "waiting": "Lumbre · Waiting for Voxtype. Right-click for settings.",
+  "query": "Lumbre · Voice query active. Right-click for settings."
+}

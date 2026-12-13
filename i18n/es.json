@@ -1,0 +1,12 @@
+{
+  "listening": "Lumbre · Esperando la frase de activación. Clic para pausar. Clic derecho para configurar.",
+  "chat": "Lumbre · Conversación activa. Clic para detener y pausar. Clic derecho para configurar.",
+  "busy": "Dictado de Omarchy · Lumbre espera a que termines. Clic derecho para configurar.",
+  "paused": "Lumbre · Activación por voz pausada. Clic para reanudar. Clic derecho para configurar.",
+  "locked": "Lumbre · Esperando el desbloqueo. Clic derecho para configurar.",
+  "legacy": "Lumbre · Cierra el detector anterior con Ctrl+C en su terminal. Clic derecho para configurar.",
+  "offline": "Lumbre · Servicio inactivo. Clic para arrancar. Clic derecho para configurar.",
+  "error": "Lumbre · Revisa la configuración y el micrófono. Clic derecho para configurar.",
+  "waiting": "Lumbre · Esperando a Voxtype. Clic derecho para configurar.",
+  "query": "Lumbre · Consulta de voz activa. Clic derecho para configurar."
+}

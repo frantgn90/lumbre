@@ -1,0 +1,17 @@
+#!/bin/bash
+set -eu
+dir="$(dirname "$(realpath "$0")")/engine"
+export PYTHONDONTWRITEBYTECODE=1
+export PATH="$PATH:$HOME/.local/bin:/usr/share/omarchy/bin:$HOME/.local/share/mise/command-wrappers/bin:$HOME/.local/share/mise/shims"
+case "${1:-}" in
+  ""|ask) exec /usr/bin/python "$dir/assistant.py" ;;
+  chat|--chat) exec /usr/bin/python "$dir/assistant.py" --chat ;;
+  settings|welcome) exec qs -n -p "$dir/../Settings.qml" ;;
+  bootstrap|uninstall|info|save) exec /usr/bin/python "$dir/integration.py" "$1" ;;
+  wake) shift; exec /usr/bin/python "$dir/wake.py" "$@" ;;
+  status|check|pause|resume|toggle|start|name|phrase|provider|model)
+    exec /usr/bin/python "$dir/control.py" "$@" ;;
+  --help|-h|help)
+    echo 'Lumbre · ask | chat | settings | status | check | pause | resume | toggle | name | phrase | provider | model | uninstall' ;;
+  *) exit 2 ;;
+esac

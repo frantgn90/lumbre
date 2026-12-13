@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lumbre.voice",
+  "name": "Lumbre",
+  "version": "0.3.0",
+  "author": "Lumbre",
+  "description": "Voice assistant for Omarchy with local wake detection and configurable AI providers",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Lumbre.qml"
+  },
+  "barWidget": {
+    "displayName": "Lumbre",
+    "description": "Toggle voice activation",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

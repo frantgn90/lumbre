@@ -1,0 +1,19 @@
+name = "Astra"
+wake_phrase = "Oye, {name}"
+aliases = []
+provider = "codex"
+model = ""
+language = "es"
+shortcut = "CTRL + ALT + A"
+chat_shortcut = "CTRL + ALT + C"
+voice = "off"
+silence_seconds = 1.4
+idle_seconds = 45
+history_turns = 12
+history_minutes = 30
+instructions = ""
+
+[executables]
+codex = "codex"
+claude = "claude"
+gemini = "gemini"
